@@ -1,0 +1,9 @@
+const firebaseConfig = {
+  apiKey: "AIzaSyD3DvNpPE4rn0m9ciuxf2e5vg8fRfcbkXw",
+  authDomain: "flip-stack-io.firebaseapp.com",
+  databaseURL: "https://flip-stack-io-default-rtdb.europe-west1.firebasedatabase.app",
+  projectId: "flip-stack-io",
+  storageBucket: "flip-stack-io.firebasestorage.app",
+  messagingSenderId: "943350524798",
+  appId: "1:943350524798:web:154fcd265970bd46c2a12f"
+};
